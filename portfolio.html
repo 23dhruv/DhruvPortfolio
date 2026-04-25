@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Rathod | Portfolio</title>
+    <link rel="shortcut icon" href="./assets/images/logo/MvLogo.png" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio-style.css">
+</head>
+
+<body>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="portfolio-hero">
+            <div class="hero-background">
+                <div class="hero-grid">
+                    <!-- Grid of dots for background effect -->
+                    <div class="dot-grid"></div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">My <span class="highlight">Projects</span></h1>
+                    <p class="subtitle">A showcase of my technical skills and creative solutions</p>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1.5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#project1" class="btn-primary">View Projects</a>
+                        <a href="index.html#contact" class="btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Project Filters -->
+        <section class="project-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-grid">
+            <div class="container">
+                <div class="projects-wrapper">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="fullstack" id="project1">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project1.png"
+                                alt="TradeTrack: Inventory & Billing Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>TradeTrack: Inventory & Billing Dashboard</h3>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node</span>
+                                <span>MongoDB</span>
+                                <span>Elasticsearch</span>
+                            </div>
+                            <p>A comprehensive inventory and billing system designed for retail and wholesale operations
+                                with real-time alerts and analytics.</p>
+                            <div class="project-links">
+                                <a href="#project1-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <!-- <div class="project-card" data-category="fullstack" id="project2">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project2.png" alt="MediCore">
+                        </div>
+                        <div class="project-info">
+                            <h3>MediCore: Hospital Management</h3>
+                            <div class="project-tech">
+                                <span>Spring Boot</span>
+                                <span>React</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <p>Comprehensive hospital management software to manage patient lifecycle, medical records, and billing efficiently through a web interface.</p>
+                            <div class="project-links">
+                                <a href="#project2-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="backend" id="project3">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project3.png"
+                                alt="Description Generator with Gemini AI">
+                        </div>
+                        <div class="project-info">
+                            <h3>Description Generator with Gemini AI</h3>
+                            <div class="project-tech">
+                                <span>Node.js</span>
+                                <span>React</span>
+                                <span>Gemini API</span>
+                            </div>
+                            <p>Implemented a product description generator using Gemini AI to auto-generate compelling
+                                content for e-commerce listings.</p>
+                            <div class="project-links">
+                                <a href="#project3-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <!-- <div class="project-card" data-category="web" id="project4">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project4.png" alt="FlavotFetch">
+                        </div>
+                        <div class="project-info">
+                            <h3>FlavotFetch</h3>
+                            <div class="project-tech">
+                                <span>Elasticsearch</span>
+                                <span>React</span>
+                                <span>RESTful API</span>
+                            </div>
+                            <p>Search food items and view their step-by-step cooking process using data fetched from a REST API.</p>
+                            <div class="project-links">
+                                <a href="#project4-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="backend" id="project5">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project5.png" alt="Customer Support Ticket System">
+                        </div>
+                        <div class="project-info">
+                            <h3>Customer Support Ticket System</h3>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                            </div>
+                            <p>A backend system to manage customer support tickets with features like ticket creation,
+                                assignment, status tracking, and user role management using Java, Spring Boot, and
+                                MySQL.</p>
+                            <div class="project-links">
+                                <a href="#project5-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <!-- <div class="project-card" data-category="web" id="project6">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/project6.jpg" alt="Personal Portfolio Website">
+                        </div>
+                        <div class="project-info">
+                            <h3>Personal Portfolio Website</h3>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <p>Responsive personal portfolio website with modern design and interactive elements.</p>
+                            <div class="project-links">
+                                <a href="#project6-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div> -->
+                    <div class="project-card" data-category="fullstack" id="project7">
+                        <div class="project-image">
+                            <img src="./assets/images/portfolio/Photo_renamer.png"
+                                alt="TradeTrack: Inventory & Billing Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>Photo Renamer</h3>
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>Firebase</span>
+                            </div>
+                            <p>A photo renamer tool that automatically renames photos based on their date and time
+                                taken.</p>
+                            <div class="project-links">
+                                <a href="#project7-modal" class="btn-details">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modals -->
+        <!-- Project 1 Modal -->
+        <div id="project1-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>TradeTrack: Inventory & Billing Dashboard</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project1.png"
+                            alt="TradeTrack: Inventory & Billing Dashboard">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>TradeTrack is a business management system designed for both wholesalers and retailers to
+                                streamline inventory control, monitor profit and loss, generate bills, and receive
+                                automated low-stock alerts. The platform provides an intuitive dashboard for tracking
+                                item performance, managing stock entries, editing products, and printing
+                                invoices—helping businesses stay organized and responsive.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>Kafka</span>
+                                <span>MongoDB</span>
+                                <span>Elasticsearch</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>Inventory tracking for wholesalers and retailers with real-time stock updates</li>
+                                <li>Profit and loss dashboard with sales analytics and reporting</li>
+                                <li>Stock-out alerts via email for timely replenishment</li>
+                                <li>Printable and downloadable invoice/bill generation</li>
+                                <li>Item management with add/edit/delete support</li>
+                                <li>Searchable product listings with category-wise filters</li>
+                                <li>Role-based access control for secure user management</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 Modal -->
+        <div id="project2-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>MediCore: Hospital Management</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project2.png" alt="MediCore">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>MediCore is a full-featured hospital management system that streamlines the entire
+                                patient journey—from registration to discharge—while supporting clinical documentation,
+                                billing, and follow-up tracking. Built for administrative efficiency and patient care
+                                coordination, MediCore allows healthcare providers to manage patient records, vitals,
+                                prescriptions, and treatments with editable entries and search functionality. It also
+                                supports invoice printing, dynamic medicine management, and role-based access for secure
+                                usage.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>Spring Boot</span>
+                                <span>React</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>End-to-end patient management from registration to discharge</li>
+                                <li>Dynamic prescription generation with medicine database integration</li>
+                                <li>Vitals tracking with editable entries for temperature, BP, pulse, and SpO₂</li>
+                                <li>Searchable and updatable patient records</li>
+                                <li>Invoice and bill printing with auto-calculated totals</li>
+                                <li>Automated follow-up scheduling and past history tracking</li>
+                                <li>Role-based login with secure access for doctors and admins</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3 Modal -->
+        <div id="project3-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Description Generator with Gemini AI</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project3.png" alt="Description Generator with Gemini AI">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>This project leverages Gemini AI to automatically generate engaging and context-aware
+                                product descriptions for e-commerce platforms. By inputting basic product details (like
+                                name, category, and features), the system uses Gemini’s language model to craft
+                                compelling, SEO-friendly descriptions. This reduces manual effort, ensures consistency
+                                across listings, and enhances product visibility and conversion rates.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>Node.js</span>
+                                <span>React</span>
+                                <span>REST APIs</span>
+                                <span>DocuSign API</span>
+                                <span>Machine Learning</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>AI-powered product description generation using Gemini API</li>
+                                <li>Context-aware and SEO-friendly content output</li>
+                                <li>Customizable tone and length based on product type</li>
+                                <li>Bulk description generation for multiple products</li>
+                                <li>Real-time preview and editing before publishing</li>
+                                <li>Integration-ready with e-commerce platforms via REST API</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 4 Modal -->
+        <div id="project4-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>FlavotFetch</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project4.jpg" alt="FlavotFetch">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>FlavourTouch is an intelligent recipe discovery platform that enables users to search
+                                food items and instantly access their complete cooking process using data from external
+                                REST APIs. It enhances the cooking experience by delivering step-by-step preparation
+                                instructions, ingredients, and serving suggestions in a clean, user-friendly interface.
+                                Ideal for food enthusiasts, FlavourTouch makes exploring new dishes simple and
+                                enjoyable.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>Elasticsearch</span>
+                                <span>Spring Boot</span>
+                                <span>React</span>
+
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>Search food items with instant recipe retrieval via REST API</li>
+                                <li>Step-by-step cooking instructions with ingredient details</li>
+                                <li>User-friendly interface for browsing and exploring dishes</li>
+                                <li>Dynamic search suggestions and real-time filtering</li>
+                                <li>Responsive design for seamless use across devices</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 5 Modal -->
+        <div id="project5-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Customer Support Ticket System</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project5.png" alt="Customer Support Ticket System">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>The Customer Support Ticket System is a backend-driven application designed to streamline
+                                customer service operations. It enables users to submit support tickets, track their
+                                status, and receive timely updates, while administrators and support agents can assign,
+                                prioritize, and resolve issues efficiently. Built with Java, Spring Boot, and MySQL, the
+                                system features role-based access, ticket categorization, email notifications, and
+                                status management to ensure transparent and organized support workflows.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                                <span>Cron Jobs</span>
+                                <span>Email APIs</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>Ticket creation, assignment, and status tracking (Open, In Progress, Resolved,
+                                    Closed)</li>
+                                <li>Role-based access control for admins, agents, and users</li>
+                                <li>Email notifications for ticket updates and status changes</li>
+                                <li>Priority tagging and filtering for effective ticket management</li>
+                                <li>Searchable ticket history with pagination and date filters</li>
+                                <li>Responsive admin dashboard with support performance insights</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 6 Modal -->
+        <div id="project6-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Personal Portfolio Website</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/project6.jpg" alt="Personal Portfolio Website">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>Responsive personal portfolio website with modern design and interactive elements. The
+                                website showcases my skills, experience, and projects in a clean and professional
+                                manner.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Responsive Design</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>Responsive design for all devices</li>
+                                <li>Interactive project showcase</li>
+                                <li>Smooth animations and transitions</li>
+                                <li>Contact form integration</li>
+                                <li>Performance optimized loading</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="project7-modal" class="project-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Photo Renamer</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-gallery">
+                        <img src="./assets/images/portfolio/Photo_renamer.png" alt="Photo Renamer">
+                    </div>
+                    <div class="project-details">
+                        <div class="details-section">
+                            <h3>Project Overview</h3>
+                            <p>As an Amazon seller, uploading product images can be a tedious task, especially when each
+                                file needs to match your SKU number exactly. Photo Renamer makes this process
+                                effortless. Simply upload your Excel file (with the first column as 'seller-sku' and the
+                                second as 'asin1'), and our system automatically renames your images in bulk. No more
+                                manual renaming—save time and reduce errors.</p>
+                        </div>
+                        <div class="details-section">
+                            <h3>Technologies Used</h3>
+                            <div class="tech-tags">
+                                <span>Next.js</span>
+                                <span>Firebase</span>
+                                <span>Responsive Design</span>
+                            </div>
+                        </div>
+                        <div class="details-section">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li>Responsive design for all devices</li>
+                                <li>Interactive project showcase</li>
+                                <li>Smooth animations and transitions</li>
+                                <li>Contact form integration</li>
+                                <li>Performance optimized loading</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <section class="portfolio-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Let's work together on your next project</h2>
+                    <p>I'm currently available for freelance work and open to new opportunities.</p>
+                    <a href="index.html#contact" class="btn-contact">Get in Touch</a>
+                </div>
+                <div class="cta-background">
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="./assets/images/logo/MvLogo.png" alt="Dhruv Rathod" class="logo">
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="index.html#about">About</a>
+                    <a href="index.html#skills">Skills</a>
+                    <a href="index.html#experience">Experience</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/dhruv-rathod-dr2309" target="_blank"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://github.com/dhruvrathod2309" target="_blank"><i class="bi bi-github"></i></a>
+                    <a href="mailto:rathoddhruv2309@gmail.com"><i class="bi bi-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 | Designed and Coded with ❤ by Dhruv Rathod</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="./script.js"></script>
+    <script src="./portfolio-script.js"></script>
+</body>
+
+</html>

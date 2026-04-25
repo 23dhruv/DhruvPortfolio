@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dhruv Rathod | Software Engineer</title>
+    <link rel="shortcut icon" href="./assets/images/logo/RD_logo.jpg" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Raleway:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <section id="loader">
+        <dotlottie-player src="https://lottie.host/f13c880c-95ff-48b5-93d8-c99cf25da5ae/X8709o1pdu.json"
+            background="transparent" speed="1" style="width: 400px; height: 400px;" loop autoplay></dotlottie-player>
+    </section> -->
+    <!-- Custom cursor elements -->
+    <div class="cursor-outer"></div>
+    <div class="cursor-inner"></div>
+    <div class="cursor-dot"></div>
+
+
+    <div id="content-wrapper" class="visible">
+
+        <header>
+            <nav id="navbar">
+                <div class="nav-container">
+                    <div class="nav-left">
+                        <a href="index.html">
+                            <img src="./assets/images/logo/RD_logo.jpg" alt="Dhruv Rathod" class="logo">
+                        </a>
+                    </div>
+                    <div class="nav-right">
+                        <div class="hamburger-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul>
+                            <li><a onclick="goToSection('about', false)">About</a></li>
+                            <li><a onclick="goToSection('skills', false)">Skills</a></li>
+                            <li><a onclick="goToSection('experience', false)">Work</a></li>
+                            <li><a onclick="goToSection('portfolio', false)">Portfolio</a></li>
+                            <li><a onclick="goToSection('contact', false)">Contact</a></li>
+                            <li><a href="./assets/Rathod_Dhruv_CV.pdf" download="Dhruv_Rathod_CV.pdf">Download CV</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <div class="menu-overlay"></div>
+        </header>
+
+        <div class="line"></div>
+
+        <section id="intro">
+            <div class="intro-container">
+                <div class="intro-text">
+                    <h1>Dhruv Rathod</h1>
+                    <div class="typing-container">
+                        <span class="static-text">I'm a </span>
+                        <span class="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="intro-description">Crafting scalable backend systems and elegant full-stack applications
+                        with nearly 3 years of professional experience.</p>
+                    <div class="intro-highlights">
+                        <div class="highlight-item">
+                            <i class="bi bi-code-square"></i>
+                            <span> React.js,Next.js, Node.js,Express.js,MongoDB</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-hdd-stack"></i>
+                            <span>Microfrontend Architecture</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-cloud"></i>
+                            <span>AWS & GCP</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-palette"></i>
+                            <span>Web Designing (HTML, CSS, JS)</span>
+                        </div>
+                    </div>
+                    <div class="intro-cta">
+                        <a href="#contact" class="btn-contact" onclick="goToSection('contact', true)">Get In Touch</a>
+                        <a href="#portfolio" class="btn-portfolio-link" onclick="goToSection('portfolio', true)">View My
+                            Work</a>
+                    </div>
+                    <h4><i class="bi bi-geo-alt-fill"></i> Ahmedabad, India</h4>
+                </div>
+                <div class="intro-photo">
+                    <div class="photo-container">
+                        <!-- Main profile image with animated border -->
+                        <div class="profile-image-wrapper">
+                            <img src="./assets/images/dhruv.jpeg" alt="Dhruv Rathod" class="profile-image">
+                            <div class="image-border"></div>
+                        </div>
+
+                        <!-- Floating tech icons around the profile -->
+                        <div class="floating-icons">
+                            <div class="tech-icon" style="--delay: 0s; --top: 10%; --left: 0%;">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <div class="tech-icon" style="--delay: 1s; --top: 70%; --left: 5%;">
+                                <i class="bi bi-database"></i>
+                            </div>
+                            <div class="tech-icon" style="--delay: 2s; --top: 20%; --left: 85%;">
+                                <i class="bi bi-braces"></i>
+                            </div>
+                            <div class="tech-icon" style="--delay: 3s; --top: 80%; --left: 80%;">
+                                <i class="bi bi-cloud"></i>
+                            </div>
+                            <div class="tech-icon" style="--delay: 4s; --top: 40%; --left: 90%;">
+                                <i class="bi bi-gear"></i>
+                            </div>
+                        </div>
+
+                        <!-- Animated background elements -->
+                        <div class="background-shapes">
+                            <div class="shape shape-1"></div>
+                            <div class="shape shape-2"></div>
+                            <div class="shape shape-3"></div>
+                        </div>
+
+                        <!-- Experience badge -->
+                        <div class="experience-badge">
+                            <span class="years">3</span>
+                            <span class="text">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section id="arrow-down">
+            <div>
+                <button class="animated-button" onclick="goToSection('about', true)"><i
+                        class="bi bi-arrow-down-circle"></i></button>
+            </div>
+        </section> -->
+
+        <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+
+        <section id="about">
+            <h2>About me</h2>
+            <p>Hi, I'm Dhruv Rathod, a dedicated and results-oriented Full-Stack Developer with nearly 2 years of
+                professional experience in developing scalable web applications and robust backend systems. During my
+                tenure at TCS, I have worked extensively with technologies like Java, Spring Boot, React, Node.js,
+                MongoDB, and Express.js, contributing to multiple enterprise-level projects across diverse domains.</p>
+            <p>My journey in software development is driven by a strong passion for building efficient systems and
+                delivering impactful user experiences. From designing RESTful APIs and integrating databases to
+                developing dynamic front-end interfaces, I enjoy working across the stack and collaborating with
+                cross-functional teams to turn ideas into reality. I'm committed to continuous learning and always
+                looking for ways to optimize performance, automate workflows, and build reliable solutions that scale.
+            </p>
+            <div class="skills-highlight">
+                <h3>I bring to the table:</h3>
+                <div class="skills-cards">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h4>Frontend Expertise</h4>
+                        <p>Expert in designing websites and frontend development with React, TypeScript, and modern CSS
+                            frameworks.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-server"></i>
+                        </div>
+                        <h4>Backend Engineering</h4>
+                        <p>Solid background in backend engineering, distributed systems, and microservices architecture.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <h4>Tech Stack Mastery</h4>
+                        <p>Hands-on expertise in React.js, Next.js, Node.js, Express.js, MongoDB, Docker, and databases.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-cloud-check"></i>
+                        </div>
+                        <h4>Cloud & DevOps</h4>
+                        <p>Experience with CI/CD pipelines, and observability tools for robust deployments.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-speedometer2"></i>
+                        </div>
+                        <h4>Quality Focus</h4>
+                        <p>A keen eye for performance, security, and maintainability in all projects.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Team Collaboration</h4>
+                        <p>Strong communication skills with experience in cross-functional teams and mentoring junior
+                            developers.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p>Let's build something impactful together!</p>
+        </section>
+
+
+        <!-- <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+        
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <p>The skills, tools and technologies I am really good at:</p>
+            <ul class="skills-list">
+                <li><img src="./assets/images/dev_iconss/java/java-original-wordmark.svg" alt="Java"></li>
+                <li><img src="./assets/images/dev_iconss/go/go-original.svg" alt="Go (Programming Language)"></li>
+                <li><img src="./assets/images/dev_iconss/python/python-original.svg" alt="Python"></li>
+                <li><img src="./assets/images/dev_iconss/cplusplus/cplusplus-original.svg" alt="C++"></li>
+                <li><img src="./assets/images/dev_iconss/javascript/javascript-original.svg" alt="JavaScript"></li>
+                <li><img src="./assets/images/dev_iconss/typescript/typescript-original.svg" alt="TypeScript"></li>
+
+                <li><img src="./assets/images/dev_iconss/spring/spring-original-wordmark.svg" alt="Spring Boot"></li>
+                <li><img src="./assets/images/dev_iconss/angular/angular-original.svg" alt="Angular"></li>
+                <li><img src="./assets/images/dev_iconss/bootstrap/bootstrap-plain.svg" alt="Bootstrap"></li>
+                <li><img src="./assets/images/dev_iconss/jquery/jquery-original.svg" alt="jQuery"></li>
+                <li><img src="./assets/images/dev_iconss/hibernate/hibernate-original-wordmark.svg" alt="Hibernate">
+                </li>
+
+                <li><img src="./assets/images/dev_iconss/html5/html5-original.svg" alt="HTML5"></li>
+                <li><img src="./assets/images/dev_iconss/css3/css3-original.svg" alt="CSS3"></li>
+                <li><img src="./assets/images/dev_iconss/tomcat/tomcat-original.svg" alt="Tomcat"></li>
+
+                <li><img src="./assets/images/dev_iconss/amazonwebservices/amazonwebservices-original.svg" alt="AWS">
+                </li>
+                <li><img src="./assets/images/dev_iconss/docker/docker-original.svg" alt="Docker"></li>
+                <li><img src="./assets/images/dev_iconss/kubernetes/kubernetes-plain.svg" alt="Kubernetes"></li>
+                <li><img src="./assets/images/dev_iconss/git/git-original.svg" alt="Git"></li>
+
+                <li><img src="./assets/images/dev_iconss/mysql/mysql-original.svg" alt="MySQL"></li>
+                <li><img src="./assets/images/dev_iconss/postgresql/postgresql-original.svg" alt="PostgreSQL"></li>
+                <li><img src="./assets/images/dev_iconss/redis/redis-original-wordmark.svg" alt="Redis"></li>
+                <li><img src="./assets/images/dev_iconss/mariadb/mariadb-original.svg" alt="MariaDB"></li>
+
+                <li><img src="./assets/images/dev_iconss/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch">
+                </li>
+                <li><img src="./assets/images/dev_iconss/grafana/grafana-original.svg" alt="Grafana"></li>
+
+                <li><img src="./assets/images/dev_iconss/kafka/kafka-original.svg" alt="Apache Kafka"></li>
+            </ul>
+        </section> -->
+
+        <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <h3>Software Engineer</h3>
+                <p class="company-name">
+                    <img src="./assets/images/company_logos/logo.jpeg" alt="logo Logo" class="company-logo"
+                        style="width: 40px; height: 40px;">
+                    Benefits Reimagined
+                </p>
+                <p class="job-duration">Oct 2025 – Present | (Remote) India</p>
+                <ul class="job-responsibilities">
+                    <li>Working as a Frontend Developer, building responsive and user-friendly UI screens using React.js
+                        based on SAP design references.</li>
+
+                    <li>Developed dynamic and reusable UI components, ensuring consistency and seamless user experience
+                        across the application.</li>
+
+                    <li>Collaborated closely with backend teams to integrate APIs and bind data efficiently with the UI.
+                    </li>
+
+                    <li>Translated SAP-based workflows and designs into interactive web screens with high accuracy and
+                        usability.</li>
+
+                    <li>Improved UI performance and responsiveness through code optimization and efficient state
+                        management.</li>
+
+                    <li>Implemented secure authentication flows and handled user session management at the frontend
+                        level.</li>
+
+                    <li>Participated in code reviews and debugging to maintain high-quality, scalable frontend code.
+                    </li>
+                </ul>
+            </div>
+
+
+            <div class="experience-item">
+                <h3>Frontend Developer</h3>
+                <p class="company-name">
+                    <img src="./assets/images/company_logos/Bigscale.jpeg" alt="Bigscale Logo" class="company-logo"
+                        style="width: 40px; height: 40px;">
+                    Bigscal Technologies PVT LTD
+                </p>
+                <p class="job-duration">Jan 2023 – Aug 2025 | Surat, Gujarat, India · On-site</p>
+                <ul class="job-responsibilities">
+                    <li>Developed and maintained scalable, responsive web applications using React.js, JavaScript, HTML,
+                        and
+                        CSS, ensuring cross-device compatibility.</li>
+                    <li>Built reusable and modular UI components using React Hooks and functional programming
+                        principles.</li>
+                    <li>Integrated REST APIs and collaborated with backend teams to deliver seamless, data-driven user
+                        experiences.</li>
+                    <li>Improved application performance through lazy loading, code splitting, and memoization, reducing
+                        load times and enhancing UX.</li>
+                    <li>Implemented Redux for efficient global state management, minimizing redundant API calls and
+                        improving data flow.</li>
+                    <li>Participated in Agile development processes including sprint planning, daily stand-ups, and code
+                        reviews.</li>
+                    <li>Worked closely with designers to translate UI/UX designs into high-quality, production-ready
+                        interfaces.</li>
+                </ul>
+            </div>
+
+
+            <!-- <div class="experience-item">
+                <h3>Web Developer Intern</h3>
+                <p class="company-name">
+                    <img src="./assets/images/company_logos/sparrow_softtech_logo.jpg" alt="Sparrow Software Logo"
+                        class="company-logo">
+                    Sparrow Software
+                </p>
+                <p class="job-duration">Aug 2023 – Sept 2023 · 2 mos | Bhavnagar, Gujarat, India · On-site</p>
+                <ul class="job-responsibilities">
+                    <li>Developed and maintained React-based front-end applications, enhancing UI responsiveness and
+                        performance.</li>
+                    <li>Designed reusable and modular components, accelerating development and improving code
+                        maintainability.</li>
+                    <li>Improved state management with Redux Toolkit, reducing app load time by 20% and ensuring
+                        predictable data flow.</li>
+                    <li>Conducted cross-browser testing and resolved UI inconsistencies to deliver a consistent user
+                        experience across platforms.</li>
+                    <li>Implemented accessibility best practices to make the application inclusive and compliant with
+                        modern standards.</li>
+                </ul>
+            </div> -->
+
+        </section>
+
+        <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="portfolio-intro">
+                <p>Check out some of my recent projects that showcase my technical skills and problem-solving abilities.
+                </p>
+            </div>
+
+            <!-- <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="cloud">Cloud & DevOps</button>
+            </div> -->
+
+            <!-- Add this before the portfolio grid -->
+            <div class="portfolio-counter">
+                <div class="counter-item">
+                    <span class="counter-number" data-count="5">0</span>
+                    <span class="counter-label">Projects Completed</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-number" data-count="3">0</span>
+                    <span class="counter-label">Happy Clients</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-number" data-count="1.7">0</span>
+                    <span class="counter-label">Years Experience</span>
+                </div>
+            </div>
+
+            <!-- Add this before the portfolio grid -->
+            <div class="featured-project-slider">
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <!-- Featured Project 1 -->
+                        <div class="slider-item">
+                            <div class="featured-project">
+                                <div class="featured-project-image">
+                                    <img src="./assets/images/portfolio/project1.png"
+                                        alt="TradeTrack: Inventory & Billing Dashboard">
+                                    <div class="featured-project-overlay">
+                                        <div class="tech-stack">
+                                            <span>React</span>
+                                            <span>Node</span>
+                                            <span>MongoDB</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="featured-project-content">
+                                    <h3>TradeTrack: Inventory & Billing Dashboard</h3>
+                                    <p>A comprehensive inventory and billing system designed for retail and wholesale
+                                        operations with real-time alerts and analytics.</p>
+                                    <div class="featured-project-cta">
+                                        <a href="portfolio.html#project1" class="btn-view-project">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Featured Project 2 -->
+                        <div class="slider-item">
+                            <div class="featured-project">
+                                <div class="featured-project-image">
+                                    <img src="./assets/images/portfolio/project2.png" alt="MediCore">
+                                    <div class="featured-project-overlay">
+                                        <div class="tech-stack">
+                                            <span>Spring Boot</span>
+                                            <span>React</span>
+                                            <span>PostgreSQL</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="featured-project-content">
+                                    <h3>MediCore: Hospital Management</h3>
+                                    <p>Comprehensive hospital management software to manage patient lifecycle, medical
+                                        records, and billing efficiently through a web interface.</p>
+                                    <div class="featured-project-cta">
+                                        <a href="portfolio.html#project2" class="btn-view-project">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Featured Project 3 -->
+                        <div class="slider-item">
+                            <div class="featured-project">
+                                <div class="featured-project-image">
+                                    <img src="./assets/images/portfolio/project3.png"
+                                        alt="Description Generator with Gemini AI">
+                                    <div class="featured-project-overlay">
+                                        <div class="tech-stack">
+                                            <span>Node.js</span>
+                                            <span>React</span>
+                                            <span>REST APIs</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="featured-project-content">
+                                    <h3>Description Generator with Gemini AI</h3>
+                                    <p>Implemented a product description generator using Gemini AI to auto-generate
+                                        compelling content for e-commerce listings.</p>
+                                    <div class="featured-project-cta">
+                                        <a href="portfolio.html#project3" class="btn-view-project">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-arrow prev"><i class="bi bi-chevron-left"></i></button>
+                        <div class="slider-dots"></div>
+                        <button class="slider-arrow next"><i class="bi bi-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="backend,cloud">
+                    <div class="portfolio-icon">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Ad Budget Validation System</h3>
+                        <p>Automated post-serving budget validation workflow for Instamart Ads to detect overspending beyond RO limits. Built a daily cron job in Golang to fetch and compare ad spend from DynamoDB and Elasticsearch.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Golang</span>
+                            <span class="tech-tag">Kafka</span>
+                            <span class="tech-tag">DynamoDB</span>
+                            <span class="tech-tag">Elasticsearch</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="portfolio.html#project1" class="portfolio-link">
+                                <i class="bi bi-eye"></i>
+                                <span>View Details</span>
+                            </a>
+                            <a href="#" class="portfolio-link">
+                                <i class="bi bi-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="backend,fullstack">
+                    <div class="portfolio-icon">
+                        <i class="bi bi-chat-dots"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>WhatsApp Onboarding System</h3>
+                        <p>Delivered WhatsApp-based onboarding, reducing admin burden by 20% and boosting candidate satisfaction by 30%. Integrated with Spring Boot backend and Angular frontend.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">WhatsApp API</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="portfolio.html#project2" class="portfolio-link">
+                                <i class="bi bi-eye"></i>
+                                <span>View Details</span>
+                            </a>
+                            <a href="#" class="portfolio-link">
+                                <i class="bi bi-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="backend,frontend">
+                    <div class="portfolio-icon">
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>E-Signature Integration</h3>
+                        <p>Integrated e-signature solutions for secure electronic signatures. Developed a servlet for e-signature provider callbacks with real-time updates.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">OAuth</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="portfolio.html#project3" class="portfolio-link">
+                                <i class="bi bi-eye"></i>
+                                <span>View Details</span>
+                            </a>
+                            <a href="#" class="portfolio-link">
+                                <i class="bi bi-github"></i>
+                                <span>View Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+            <div class="portfolio-cta">
+                <a href="portfolio.html" class="btn-portfolio">
+                    <i class="bi bi-collection"></i>
+                    <span>View All Projects</span>
+                </a>
+            </div>
+        </section>
+
+
+        <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="bi bi-mortarboard-fill"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>B.E in Information Technology</h3>
+                        <div class="education-meta">
+                            <span class="education-institution">
+                                <i class="bi bi-building"></i> Shantilal Shah Engineering College
+                            </span>
+                            <span class="education-period">
+                                <i class="bi bi-calendar3"></i> Jul 2020 – May 2023
+                            </span>
+                            <span class="education-location">
+                                <i class="bi bi-geo-alt"></i> Bhavnagar, Gujarat, India
+                            </span>
+                        </div>
+                        <div class="education-details">
+                            <p>Though I pursued Information Technology Engineering, my academic journey included extensive exposure
+                                to computer science fundamentals like programming, data structures, and web
+                                technologies. These foundations, along with practical experience, helped me transition
+                                into Software Engineering at Bigscal Technologies PVT LTD.</p>
+                            <div class="education-highlights">
+                                <span class="highlight-tag">JavaScript & C Programming</span>
+                                <span class="highlight-tag">Web Development</span>
+                                <span class="highlight-tag">Database Management</span>
+                                <span class="highlight-tag">Software Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="separator">
+            <img src="./assets/images/separator.svg" alt="" srcset="">
+        </section>
+
+        <section id="contact">
+            <h2>Get in touch</h2>
+            <div class="contact-intro">
+                <p>I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-card contact-info">
+                    <div class="contact-card-header">
+                        <i class="bi bi-envelope-paper-heart"></i>
+                        <h3>Contact Information</h3>
+                    </div>
+                    <div class="contact-card-content">
+                        <div class="contact-detail">
+                            <i class="bi bi-envelope"></i>
+                            <span>rathoddhruv2309@gmail.com</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="bi bi-telephone"></i>
+                            <span>+91-9265807787</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Ahmedabad, Gujarat, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card contact-links">
+                    <div class="contact-card-header">
+                        <i class="bi bi-globe"></i>
+                        <h3>Find Me Online</h3>
+                    </div>
+                    <div class="contact-card-content">
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/dhruv-rathod-dr2309/" class="social-link linkedin">
+                                <i class="bi bi-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/23dhruv" class="social-link github">
+                                <i class="bi bi-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="mailto:rathoddhruv2309@gmail.com" class="social-link email">
+                                <i class="bi bi-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                            <a href="./assets/Rathod_Dhruv_CV.pdf" download="Dhruv_Rathod_CV.pdf"
+                                class="social-link resume">
+                                <i class="bi bi-file-earmark-person"></i>
+                                <span>Download CV</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <a href="mailto:rathoddhruv2309@gmail.com" class="btn-contact">
+                    <i class="bi bi-send"></i> Send Message
+                </a>
+            </div>
+
+            <hr id="separator">
+            <p id="copyright">© 2025 | Designed and Coded with <br> <i class="bi bi-heart-fill pulse"></i> <br>Dhruv
+                Rathod</p>
+
+        </section>
+    </div>
+
+
+    <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
